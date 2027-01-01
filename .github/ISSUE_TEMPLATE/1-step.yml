@@ -1,0 +1,31 @@
+name: Problem with a step
+description: Something in the guide did not work or is not clear.
+labels:
+  - documentation
+body:
+  - type: markdown
+    attributes:
+      value: '**If the battery is bent, punctured, hot or swollen, stop and keep it away from anything that can
+        burn.**'
+  - type: dropdown
+    id: step
+    attributes:
+      label: Step
+      multiple: true
+      options:
+        - 01. Open the case
+        - 02. Separate the two halves
+        - 03. Find the sound disc
+        - 04. Remove the disc
+        - 05. Put the light guide back
+        - 06. Check the rubber seal
+        - 07. Close the tracker
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: A photo helps a lot.
+    validations:
+      required: true
